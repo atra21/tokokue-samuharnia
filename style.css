@@ -1,0 +1,12 @@
+:root{--pink:#d6336c;--cream:#fff8f3}
+body{background:var(--cream);color:#4a2c2a}
+.brand{letter-spacing:3px;color:#4a2c2a;font-family:Georgia,serif}
+.btn-primary{--bs-btn-bg:var(--pink);--bs-btn-border-color:var(--pink);--bs-btn-hover-bg:#b82a5d;--bs-btn-hover-border-color:#b82a5d;--bs-btn-active-bg:#b82a5d}
+.btn-outline-primary{--bs-btn-color:var(--pink);--bs-btn-border-color:var(--pink);--bs-btn-hover-bg:var(--pink);--bs-btn-hover-border-color:var(--pink)}
+.price{color:var(--pink);font-weight:700}
+.hero{text-align:center;padding:40px 10px}
+.hero .big{font-size:72px}
+.card{border-radius:16px;border-color:#f0dcd2}
+.pic{font-size:60px;text-align:center;background:#fff1ea;border-radius:16px 16px 0 0;padding:20px}
+.pic-img{height:180px;object-fit:cover}
+.proof{max-width:320px;border-radius:12px;border:1px solid #f0dcd2}
